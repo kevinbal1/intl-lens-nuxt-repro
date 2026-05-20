@@ -1,0 +1,5 @@
+{
+  "foo": {
+    "greeting": "Bonjour depuis le layer foo"
+  }
+}
